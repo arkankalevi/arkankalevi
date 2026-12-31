@@ -3,6 +3,7 @@
 I'm an Informatics student learning AI and ML engineering by building things: training a model, then putting an API around it so someone can use it.
 
 <p>
+<a href="https://arkankalevi.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-ffffff?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/arkankalevi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ffffff?style=for-the-badge"></a>
 <a href="mailto:kaleviarkan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f1f1f?style=for-the-badge&logo=gmail&logoColor=ffffff"></a>
 </p>

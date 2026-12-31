@@ -7,11 +7,11 @@ I'm an Informatics student learning AI and ML engineering by building things: tr
 <a href="mailto:kaleviarkan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f1f1f?style=for-the-badge&logo=gmail&logoColor=ffffff"></a>
 </p>
 
-## A network that reads handwriting
+## A small network that recognises digits
 
 <img src="assets/network.svg" alt="Animation of a small neural network recognising handwritten digits. Pixels on the left light up the hidden layers, which settle on one digit from 0 to 9 on the right." width="100%">
 
-These are real activations from a small scikit-learn network that reads 98% of unseen digits correctly. Brighter cells are firing harder, and the lines are the strongest signals between layers.
+Each 8×8 image on the left is a handwritten digit from scikit-learn's digits dataset. Brighter cells are more active, lines show the strongest signals, and the lit number on the right is the network's answer. It gets 98% of the held-out test images right.
 
 ## Tools I use
 

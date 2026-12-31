@@ -1,4 +1,4 @@
-<img src="assets/name.svg" alt="Arkan Kalevi" width="100%">
+<img src="assets/header.svg" alt="Arkan Kalevi" width="100%">
 
 I'm an Informatics student learning AI and ML engineering by building things: training a model, then putting an API around it so someone can use it.
 
